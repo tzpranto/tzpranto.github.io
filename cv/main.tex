@@ -5,6 +5,9 @@
 \usepackage{titlesec}
 \usepackage[inline]{enumitem}
 \usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{textcomp}
+\usepackage{microtype}
 \usepackage{tgcursor}
 \setlist{leftmargin=5.5mm}
 
@@ -25,7 +28,7 @@
 
 
 
-\newcommand{\fontref}[2]{{\fontfamily{cmtt}\selectfont\href{#1}{#2}}}       
+\newcommand{\fontref}[2]{{\fontfamily{lmtt}\selectfont\href{#1}{#2}}}       
 
 \newcommand\mobile[1]{\renewcommand\@mobile{#1}}
 \newcommand\@mobile{}
@@ -40,9 +43,9 @@
 {\raggedright % Note the extra {
 %\begin{center}
 {\Large \bfseries \@author }
-\hfill {\large Email:{\fontfamily{cmtt} \selectfont \href{mailto:\@email}{\@email} } }\\[1ex]
-{\large Website: {\fontfamily{cmtt}\selectfont \href{\@website}{\@website}}} 
-\hfill {\large Contact: {\fontfamily{cmtt}\selectfont \@mobile}}  \\
+\hfill {\large Email:{\fontfamily{lmtt} \selectfont \href{mailto:\@email}{\@email} } }\\[1ex]
+{\large Website: {\fontfamily{lmtt}\selectfont \href{\@website}{\@website}}}
+\hfill {\large Contact: {\fontfamily{lmtt}\selectfont \@mobile}}  \\
 \hfill {\large \googlescholar{\@googlescholarlink} \github{\@githublink}}
 %\end{center}
 }} % Note the extra }
