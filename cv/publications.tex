@@ -1,7 +1,11 @@
 % Toggle: \showallpubstrue  -> full "Publications" list
 %         \showallpubsfalse -> "Selected Publications" (items wrapped in \ifshowallpubs ... \fi are hidden)
-\newif\ifshowallpubs
-\showallpubsfalse
+% Default is "selected" (main.tex -> main.pdf). cv_full.tex sets it to true before
+% loading main.tex to build cv_full.pdf with every publication.
+\expandafter\ifx\csname ifshowallpubs\endcsname\relax
+  \expandafter\newif\csname ifshowallpubs\endcsname
+  \csname showallpubsfalse\endcsname
+\fi
 
     \ifshowallpubs
 \section{Publications}
