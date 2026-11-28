@@ -28,7 +28,7 @@ const NEWS = [
   {
     date: "2025.03",
     type: "pub",
-    text: `Paper <em>"From Control to Chaos: A Comprehensive Formal Analysis of 5G's Access Control"</em> accepted at <strong>IEEE S&amp;P 2025</strong>.`,
+    text: `Co-authored paper <em>"From Control to Chaos: A Comprehensive Formal Analysis of 5G's Access Control"</em> accepted at <strong>IEEE S&amp;P 2025</strong>.`,
   },
   {
     date: "2024.08",
@@ -38,12 +38,12 @@ const NEWS = [
   {
     date: "2024.01",
     type: "pub",
-    text: `Paper <em>"CRISPR-DIPOFF: An Interpretable Deep Learning Approach for CRISPR Cas-9 Off-Target Prediction"</em> published in <strong>Briefings in Bioinformatics</strong>.`,
+    text: `First-authored paper <em>"CRISPR-DIPOFF: An Interpretable Deep Learning Approach for CRISPR Cas-9 Off-Target Prediction"</em> published in <strong>Briefings in Bioinformatics</strong>.`,
   },
   {
     date: "2023.10",
     type: "pub",
-    text: `Paper <em>"A Deep Learning Based Semi-Supervised Network Intrusion Detection System Robust to Adversarial Attacks"</em> accepted at <strong>NSysS 2023</strong>.`,
+    text: `Joint first-authored paper <em>"A Deep Learning Based Semi-Supervised Network Intrusion Detection System Robust to Adversarial Attacks"</em> accepted at <strong>NSysS 2023</strong>.`,
   },
   {
     date: "2023.08",
@@ -58,7 +58,7 @@ const NEWS = [
   {
     date: "2022.01",
     type: "pub",
-    text: `Paper <em>"Phylogenetic Analyses of SARS-CoV-2 Strains Reveal Its Link to the Spread of COVID-19 Across the Globe"</em> published in <strong>MEDINFO 2021: One World, One Health – Global Partnership for Digital Innovation</strong>, IOS Press.`,
+    text: `Co-authored paper <em>"Phylogenetic Analyses of SARS-CoV-2 Strains Reveal Its Link to the Spread of COVID-19 Across the Globe"</em> published in <strong>MEDINFO 2021: One World, One Health – Global Partnership for Digital Innovation</strong>, IOS Press.`,
   },
   {
     date: "2020.02",
@@ -68,7 +68,7 @@ const NEWS = [
   {
     date: "2020.01",
     type: "pub",
-    text: `Paper <em>"CRISPRpred(SEQ): a sequence-based method for sgRNA on target activity prediction using traditional machine learning"</em> accepted in <strong>BMC Bioinformatics</strong>.`,
+    text: `Joint first-authored paper <em>"CRISPRpred(SEQ): a sequence-based method for sgRNA on target activity prediction using traditional machine learning"</em> accepted in <strong>BMC Bioinformatics</strong>.`,
   },
   {
     date: "2019.10",

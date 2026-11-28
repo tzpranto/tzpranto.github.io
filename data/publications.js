@@ -1,9 +1,17 @@
 // Publications list. Most recent first.
 const PUBLICATIONS = [
   {
+    authors: "Ruyuan Wan, Adriana Alvarado Garcia, <strong>Md. Toufikuzzaman</strong>, Dongwon Lee, Ting-Hao (Kenneth) Huang",
+    title: "What Counts as Attack Success? Evaluating Harmfulness in Red Teaming LLMs",
+    venue: "arXiv Preprint, 2026",
+    links: [
+      { label: "pdf", url: "https://arxiv.org/abs/2611.28038" },
+    ],
+  },
+  {
     authors: "<strong>Md. Toufikuzzaman</strong>, Ahmad Mousavi, Dongwon Lee",
     title: "BLADE: Bilevel Low-rank Augmented-Lagrangian Erasure for LLM Unlearning",
-    venue: "Conference on Empirical Methods in Natural Language Processing (EMNLP), Main Conference, 2026",
+    venue: "Conference on Empirical Methods in Natural Language Processing (<strong>EMNLP</strong>), Main Conference, 2026",
     links: [
       { label: "pdf", url: "https://arxiv.org/abs/2608.22557" },
       { label: "code", url: "https://github.com/tzpranto/blade" },
@@ -52,6 +60,14 @@ const PUBLICATIONS = [
     links: [
       { label: "pdf", url: "https://www.biorxiv.org/content/10.1101/2020.06.03.131987v2.full.pdf" },
       { label: "code", url: "https://github.com/pythonLoader/Analyzing-hCov-Genome-Sequence" },
+    ],
+  },
+  {
+    authors: "Shameem Hasan, <strong>Md. Toufikuzzaman</strong>",
+    title: "Fault Occurrence Detection and Classification of Fault Type in Electrical Power Transmission Line with Machine Learning Algorithms",
+    venue: "International Journal on Electrical Engineering & Informatics, 14(3), 2022",
+    links: [
+      { label: "link", url: "https://www.proquest.com/openview/4147ac033610f2e5150845b519eb448d/1?pq-origsite=gscholar&cbl=316223" },
     ],
   },
   {
