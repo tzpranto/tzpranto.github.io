@@ -45,6 +45,6 @@ My research intersects <strong>AI and cybersecurity</strong>, with a particular 
   ],
   erdosNumber: {
     number: 4,
-    chain: "Paul Erdős → Lou Caccetta → William F. Smyth → M. Sohel Rahman → Md. Toufikuzzaman",
+    chain: "Paul Erdős → Lou Caccetta → William F. Smyth → M. Sohel Rahman → Md Toufikuzzaman",
   },
 };

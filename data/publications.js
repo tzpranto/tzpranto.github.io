@@ -1,7 +1,7 @@
 // Publications list. Most recent first.
 const PUBLICATIONS = [
   {
-    authors: "Ruyuan Wan, Adriana Alvarado Garcia, <strong>Md. Toufikuzzaman</strong>, Dongwon Lee, Ting-Hao (Kenneth) Huang",
+    authors: "Ruyuan Wan, Adriana Alvarado Garcia, <strong>Md Toufikuzzaman</strong>, Dongwon Lee, Ting-Hao (Kenneth) Huang",
     title: "What Counts as Attack Success? Evaluating Harmfulness in Red Teaming LLMs",
     venue: "arXiv Preprint, 2026",
     links: [
@@ -9,7 +9,7 @@ const PUBLICATIONS = [
     ],
   },
   {
-    authors: "<strong>Md. Toufikuzzaman</strong>, Ahmad Mousavi, Dongwon Lee",
+    authors: "<strong>Md Toufikuzzaman</strong>, Ahmad Mousavi, Dongwon Lee",
     title: "BLADE: Bilevel Low-rank Augmented-Lagrangian Erasure for LLM Unlearning",
     venue: "Conference on Empirical Methods in Natural Language Processing (<strong>EMNLP</strong>), Main Conference, 2026",
     links: [
@@ -18,7 +18,7 @@ const PUBLICATIONS = [
     ],
   },
   {
-    authors: "Tianwei Wu, Abdullah Al Ishtiaq, Tianchang Yang, Yilu Dong, Kai Tu, Zeyu Song, Ridwanul Hasan Tanvir, <strong>Md. Toufikuzzaman</strong>, Shagufta Mehnaz, Syed Rafiul Hussain",
+    authors: "Tianwei Wu, Abdullah Al Ishtiaq, Tianchang Yang, Yilu Dong, Kai Tu, Zeyu Song, Ridwanul Hasan Tanvir, <strong>Md Toufikuzzaman</strong>, Shagufta Mehnaz, Syed Rafiul Hussain",
     title: "Guardians of the Air: In-Device Detection of 5G Control-Plane Threats",
     venue: "IEEE Symposium on Security and Privacy (S&P), 2026",
     links: [
@@ -27,7 +27,7 @@ const PUBLICATIONS = [
     ],
   },
   {
-    authors: "Mujtahid Akon, <strong>Md. Toufikuzzaman</strong>, Syed Rafiul Hussain",
+    authors: "Mujtahid Akon, <strong>Md Toufikuzzaman</strong>, Syed Rafiul Hussain",
     title: "From Control to Chaos: A Comprehensive Formal Analysis of 5G's Access Control",
     venue: "IEEE Symposium on Security and Privacy (S&P), 2025",
     links: [
@@ -36,7 +36,7 @@ const PUBLICATIONS = [
     ],
   },
   {
-    authors: "<strong>Md. Toufikuzzaman</strong>, Md Abul Hassan Samee, and M. Sohel Rahman",
+    authors: "<strong>Md Toufikuzzaman</strong>, Md Abul Hassan Samee, and M. Sohel Rahman",
     title: "CRISPR-DIPOFF: An Interpretable Deep Learning Approach for CRISPR Cas-9 Off-Target Prediction",
     venue: "Briefings in Bioinformatics, 25(2), 2024",
     links: [
@@ -45,7 +45,7 @@ const PUBLICATIONS = [
     ],
   },
   {
-    authors: "Syed Md. Mukit Rashid, <strong>Md. Toufikuzzaman</strong>, and Md. Shohrab Hossain",
+    authors: "Syed Md. Mukit Rashid, <strong>Md Toufikuzzaman</strong>, and Md. Shohrab Hossain",
     title: "A Deep Learning Based Semi-Supervised Network Intrusion Detection System Robust to Adversarial Attacks",
     venue: "10th International Conference on Networking Systems and Security (NSysS), 2023",
     links: [
@@ -54,7 +54,7 @@ const PUBLICATIONS = [
     ],
   },
   {
-    authors: "Shashata Sawmya, Arpita Saha, Sadia Tasnim, Naser Anjum, <strong>Md. Toufikuzzaman</strong>, Ali Haisam Muhamad Rafid, Mohammad Saifur Rahman, M. Sohel Rahman, and Tanvir Alam",
+    authors: "Shashata Sawmya, Arpita Saha, Sadia Tasnim, Naser Anjum, <strong>Md Toufikuzzaman</strong>, Ali Haisam Muhamad Rafid, Mohammad Saifur Rahman, M. Sohel Rahman, and Tanvir Alam",
     title: "Phylogenetic Analyses of SARS-CoV-2 Strains Reveal Its Link to the Spread of COVID-19 Across the Globe",
     venue: "MEDINFO 2021: One World, One Health – Global Partnership for Digital Innovation. IOS Press, 2022",
     links: [
@@ -63,7 +63,7 @@ const PUBLICATIONS = [
     ],
   },
   {
-    authors: "Shameem Hasan, <strong>Md. Toufikuzzaman</strong>",
+    authors: "Shameem Hasan, <strong>Md Toufikuzzaman</strong>",
     title: "Fault Occurrence Detection and Classification of Fault Type in Electrical Power Transmission Line with Machine Learning Algorithms",
     venue: "International Journal on Electrical Engineering & Informatics, 14(3), 2022",
     links: [
@@ -71,7 +71,7 @@ const PUBLICATIONS = [
     ],
   },
   {
-    authors: "Ali Haisam Muhammad Rafid, <strong>Md. Toufikuzzaman</strong>, Mohammad Saifur Rahman, and M. Sohel Rahman",
+    authors: "Ali Haisam Muhammad Rafid, <strong>Md Toufikuzzaman</strong>, Mohammad Saifur Rahman, and M. Sohel Rahman",
     title: "CRISPRpred(SEQ): a sequence-based method for sgRNA on target activity prediction using traditional machine learning",
     venue: "BMC Bioinformatics 21, 223 (2020)",
     links: [
