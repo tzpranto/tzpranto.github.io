@@ -2,12 +2,12 @@ const PROFILE = {
   lastUpdated: "April 28, 2026",
   name: "Mohammed (Md) Toufikuzzaman",
   preferredName: "Toufik",
-  title: "Ph.D. Student",
+  title: "Ph.D. Candidate",
   department: "Computer Science and Engineering",
   institution: "Pennsylvania State University",
   location: "State College, PA",
   photo: "img/Toufikuzzaman.JPG",
-  bio: `I am a third-year Ph.D. student at the <a href="https://www.eecs.psu.edu/departments/EECS-Departments-Computer-Science-Engineering3.aspx">Department of Computer Science and Engineering (CSE)</a> of <a href="https://www.psu.edu/">Pennsylvania State University</a>, co-advised by <a href="https://www.cse.psu.edu/~kxc104/">Prof. Kyusun Choi</a> (CSE) and <a href="https://pike.psu.edu/dongwon/">Prof. Dongwon Lee</a> (IST). Previously, I obtained my bachelor's and master's degrees from the <a href="https://cse.buet.ac.bd/">Department of CSE</a>, <a href="https://www.buet.ac.bd/">Bangladesh University of Engineering and Technology (BUET)</a>, where I also served as a <a href="https://cse.buet.ac.bd/faculty/faculty_detail/toufikuzzaman">Lecturer and Assistant Professor</a>.<br><br>
+  bio: `I am a Ph.D. candidate at the <a href="https://www.eecs.psu.edu/departments/EECS-Departments-Computer-Science-Engineering3.aspx">Department of Computer Science and Engineering (CSE)</a> of <a href="https://www.psu.edu/">Pennsylvania State University</a>, co-advised by <a href="https://www.cse.psu.edu/~kxc104/">Prof. Kyusun Choi</a> (CSE) and <a href="https://pike.psu.edu/dongwon/">Prof. Dongwon Lee</a> (IST). Previously, I obtained my bachelor's and master's degrees from the <a href="https://cse.buet.ac.bd/">Department of CSE</a>, <a href="https://www.buet.ac.bd/">Bangladesh University of Engineering and Technology (BUET)</a>, where I also served as a <a href="https://cse.buet.ac.bd/faculty/faculty_detail/toufikuzzaman">Lecturer and Assistant Professor</a>.<br><br>
 My research intersects <strong>AI and cybersecurity</strong>, with a particular focus on the <strong>security and trustworthiness of Large Language Models (LLMs) and their surrounding ecosystem</strong>. I am also co-leading one of ten globally selected red teams at the Amazon Nova AI Challenge 2026, working on autonomous multi-agent red teaming of web applications.`,
   researchInterests: [
     "AI and Cybersecurity",

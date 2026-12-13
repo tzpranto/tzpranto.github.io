@@ -2,6 +2,11 @@
 // type: "pub" | "personal" | "career" | (omit for general news)
 const NEWS = [
   {
+    date: "2026.12",
+    type: "career",
+    text: `Passed the Ph.D. comprehensive exam and officially became a <strong>Ph.D. candidate</strong> at Penn State.`,
+  },
+  {
     date: "2026.08",
     type: "pub",
     text: `First-authored paper <em>"BLADE: Bilevel Low-rank Augmented-Lagrangian Erasure for LLM Unlearning"</em> accepted at <strong>EMNLP 2026 Main Conference</strong>.`,
