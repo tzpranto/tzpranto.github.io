@@ -31,6 +31,11 @@ const NEWS = [
     text: `Welcomed our second daughter, <strong>Mahrish Z. Tiasha</strong>.`,
   },
   {
+    date: "2025.04",
+    type: "career",
+    text: `Passed the Ph.D. qualifying exam with <strong>High Pass</strong> in both Theory and Systems.`,
+  },
+  {
     date: "2025.03",
     type: "pub",
     text: `Co-authored paper <em>"From Control to Chaos: A Comprehensive Formal Analysis of 5G's Access Control"</em> accepted at <strong>IEEE S&amp;P 2025</strong>.`,
